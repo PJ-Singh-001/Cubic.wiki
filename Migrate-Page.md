@@ -1,4 +1,3 @@
-# Migrate Page
 The Cubic Migrate Page, appears if you have selected an existing project that was created using a previous version of Cubic.
 
 All projects created with a version of Cubic prior to version 2020.05 must be migrated in order to continue customizing them. Simply click the Migrate button, and this one-time step will update the legacy project and automatically transition to the Cubic Project page. Once a project is migrated to the current release of Cubic, it can not be opened using an older version of Cubic.
