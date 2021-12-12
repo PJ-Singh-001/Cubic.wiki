@@ -6,7 +6,7 @@ Here is an example to copy additional wallpapers into your customized environmen
 
 Then simply drag the new wallpapers onto the Cubic window.
 
-<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2007%20Terminal%20Copy%20Page.png" width="600"/>
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Terminal%20Copy%20Page.png" width="600"/>
 
 Tip: Be sure to list the new wallpapers in an XML file under /usr/share/gnome-background-properties, so they will be listed in the Change Background dialog when the user right-clicks on his/her desktop.
 
