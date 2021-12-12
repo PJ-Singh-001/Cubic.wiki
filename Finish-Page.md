@@ -1,6 +1,6 @@
 On the Cubic Finish Page, information about the customized disk image will be displayed.
 
-<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2020%20Finish%20Page.png" width="600"/>
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Finish%20Page.png" width="600"/>
 
 Click the Test button to test the generated ISO. The QEMU † emulator will launch and boot into the new ISO. If you do not have enough memory to permit testing, you will not see the Test button.
 
