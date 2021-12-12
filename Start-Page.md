@@ -1,5 +1,3 @@
-# Start Page
-
 On the Cubic Start Page, select a directory for your customization project.
 Create a new folder for your project using the file chooser dialog, if needed.
 
