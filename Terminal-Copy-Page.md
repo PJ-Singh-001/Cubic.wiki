@@ -1,5 +1,3 @@
-# Terminal Copy Page
-
 You can copy files or directories into the current directory by dragging them onto the terminal window, using the right-click context menu, or by using the Copy files button in the header bar . Note that the context menu also allows you to copy-and-paste text in the terminal (Ctrl-Shift-C and Ctrl-Shift-V will not work).
 
 Here is an example to copy additional wallpapers into your customized environment.
