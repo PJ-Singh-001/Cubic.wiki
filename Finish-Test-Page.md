@@ -2,7 +2,7 @@ The QEMU † emulator will launch automatically and boot the generated ISO for t
 
 Note: It is not recommended to run Cubic inside a virtual machine, because the QEMU emulator will not have access to the host system's CPU virtualization capabilities, and performance will be severely degraded. Instead, install and run Cubic directly on your host machine.
 
-<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2021%20Finish%20Test%20Page.png" width="600"/>
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Finish%20Test%20Page.png" width="600"/>
 
 The Cubic Test page displays information about the ISO running in the emulator, including the custom disk file name, directory path, checksum, checksum file name, version, volume id, release, and disk name. If you clicked the Test button on the Project page, this information will reflect the previously generated disk image, and may not match your changes on the Project page. If you clicked the Test button on the Finish page, this information will reflect the newly generated disk image and will match your changes on the Project page.
 
@@ -14,7 +14,7 @@ If the emulator could not be launched, the message, "Error. Unable to test the g
 
 Cubic automatically selects necessary parameters and options to start the emulator. System memory is allocated automatically based on available memory, while reserving at least 512 GB for the system. The emulator has access to all CPU cores and audio is delivered through a simulated Intel 82801AA AC97 Audio compatible sound card and a simulated Intel HD Audio Controller and HDA codec.
 
-<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2022%20Emulator.png" width="600"/>
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Emulator.png" width="600"/>
 
 Ctrl-Alt-G or Ctrl-Alt can be used to toggle mouse capture, if necessary (such as when customizing a server ISO). The actual key combination will be shown at the top of the emulator window, whenever the mouse and keyboard input are captured by the emulator.
 
