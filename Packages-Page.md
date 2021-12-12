@@ -1,5 +1,7 @@
 The Cubic Packages Page lists all packages installed in your customized Linux file system. The packages with a check mark next to them are flagged to be automatically removed by the "Ubiquity live CD installer".
 
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2010%20Packages%20Page.png" width="600"/>
+
 Only packages that are checked will be removed once the OS has been installed. If you do not want Ubiquity to remove a package, after installing your customized Linux system, simply un-check that package.
 
 Note that all packages listed will be still available when you boot into the Live environment using the customized ISO.
