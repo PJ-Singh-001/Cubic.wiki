@@ -11,3 +11,5 @@ Tip: Be sure to list the new wallpapers in an XML file under /usr/share/gnome-ba
 Note that the Cubic GUI currently does not support copying files over the network, but you can use the rcp or scp commands from within the terminal environment.
 
 This page will automatically transition to the next page when it is done.
+
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2007%20Terminal%20Copy%20Page.png" width="600"/>
