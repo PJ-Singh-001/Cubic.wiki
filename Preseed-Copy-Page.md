@@ -1,2 +1,1 @@
-# Preseed Copy Page
 You can copy files or directories into the current selected directory by using the Copy files button in the header bar. This page will automatically transition back to the Preseed tab of the Options page when it is done.
