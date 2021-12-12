@@ -1,7 +1,7 @@
 * [Start Page](https://github.com/PJ-Singh-001/Cubic/wiki/Start-Page)
 * [Migrate Page](https://github.com/PJ-Singh-001/Cubic/wiki/Migrate-Page)
 * [Project Page](https://github.com/PJ-Singh-001/Cubic/wiki/Project-Page)
-* [Test Page](https://github.com/PJ-Singh-001/Cubic/wiki/Test-Page)
+  * [Project Test Page](https://github.com/PJ-Singh-001/Cubic/wiki/Project-Test-Page)
 * [Delete Page](https://github.com/PJ-Singh-001/Cubic/wiki/Delete-Page)
 * [Extract Page](https://github.com/PJ-Singh-001/Cubic/wiki/Extract-Page)
 * [Terminal Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page)
@@ -17,3 +17,4 @@
 * [Compression Page](https://github.com/PJ-Singh-001/Cubic/wiki/Compression-Page)
 * [Generate Page](https://github.com/PJ-Singh-001/Cubic/wiki/Generate-Page)
 * [Finish Page](https://github.com/PJ-Singh-001/Cubic/wiki/Finish-Page)
+  * [Finish Test Page](https://github.com/PJ-Singh-001/Cubic/wiki/Finish-Test-Page)
