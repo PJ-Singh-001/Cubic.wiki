@@ -1,5 +1,7 @@
 The Cubic Compression Page allows you to select the algorithm used to compress your customized Linux file system. For most users, it is OK to proceed with the default algorithm, gzip.
 
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2017%20Compression%20Page.png" width="600"/>
+
 Six options are offered on this page,
 
 1. lz4 (fast compression algorithm)
