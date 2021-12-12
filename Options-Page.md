@@ -7,7 +7,7 @@ The Cubic Options Page features three tabs:
 ## Kernel Tab
 The Kernel Tab shows a list of additional kernels you may have installed to your customized Linux system, in the chroot environment. You can chose to use one of these as the boot kernel for your new live iso. It's a good idea to just accept the recommended default on this page.
 
-<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2011%20Options%20Page%20Kernel%20Tab.png" width="600"/>
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Options%20Page%20Kernel%20Tab.png" width="600"/>
 
 Note that the ISO Boot files will automatically be updated with your selected kernel files (vmlinuz and initrd). Cubic will also automatically correct the file extension (initrd.lz, initrd.gz, etc.) even if your original ISO had the wrong file extension. If you want to change this extension, see Answer "How to change the extension of the initrd file?" (https://answers.launchpad.net/cubic/+question/693009).
 
@@ -16,9 +16,9 @@ Note that the ISO Boot files will automatically be updated with your selected ke
 ## Preseed Tab
 The Preseed Tab allows you to create, edit, or delete Preseed files.
 
-<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2012%20Options%20Page%20Preseed%20Tab.png" width="600"/>
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Options%20Page%20Preseed%20Tab.png" width="600"/>
 
 ## Boot Tab
 The Boot Tab allows you to update the boot parameters used while booting the customized Live ISO. These files are automatically updated to reflect the correct kernel files (vmlinuz and initrd).
 
-<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2014%20Options%20Page%20Boot%20Tab.png" width="600"/>
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Options%20Page%20Boot%20Tab.png" width="600"/>
