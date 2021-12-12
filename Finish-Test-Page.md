@@ -2,6 +2,8 @@ The QEMU † emulator will launch automatically and boot the generated ISO for t
 
 Note: It is not recommended to run Cubic inside a virtual machine, because the QEMU emulator will not have access to the host system's CPU virtualization capabilities, and performance will be severely degraded. Instead, install and run Cubic directly on your host machine.
 
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2021%20Finish%20Test.png" width="600"/>
+
 The Cubic Test page displays information about the ISO running in the emulator, including the custom disk file name, directory path, checksum, checksum file name, version, volume id, release, and disk name. If you clicked the Test button on the Project page, this information will reflect the previously generated disk image, and may not match your changes on the Project page. If you clicked the Test button on the Finish page, this information will reflect the newly generated disk image and will match your changes on the Project page.
 
 Clicking the folder icon next to the custom disk file name opens a file browser displaying this file. Clicking the folder icon next to the checksum file name opens a file browser displaying this file.
