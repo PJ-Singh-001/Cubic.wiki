@@ -7,4 +7,4 @@ Ensure that the directory you select is on a partition that supports Linux file 
 
 Directories on NTFS or FAT partitions can not be selected. Mounted remote directories can not be selected.
 
-<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2001%20Start%20Page.png" width="600"/>
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Start%20Page.png" width="600"/>
