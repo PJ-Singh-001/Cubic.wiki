@@ -6,7 +6,6 @@
 * [Extract Page](https://github.com/PJ-Singh-001/Cubic/wiki/Extract-Page)
 * [Terminal Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page)
   * [Terminal Copy Page](https://github.com/PJ-Singh-001/Cubic/wiki/Copy-Page)
-* [Copy Page](https://github.com/PJ-Singh-001/Cubic/wiki/-Page)
 * [Prepare Page](https://github.com/PJ-Singh-001/Cubic/wiki/Prepare-Page)
 * [Packages Page](https://github.com/PJ-Singh-001/Cubic/wiki/Packages-Page)
 * [Options Page](https://github.com/PJ-Singh-001/Cubic/wiki/Options-Page)
