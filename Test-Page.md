@@ -1,4 +1,3 @@
-# Test Page
 The QEMU † emulator will launch automatically and boot the generated ISO for testing purposes.
 
 Note: It is not recommended to run Cubic inside a virtual machine, because the QEMU emulator will not have access to the host system's CPU virtualization capabilities, and performance will be severely degraded. Instead, install and run Cubic directly on your host machine.
