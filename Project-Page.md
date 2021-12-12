@@ -4,6 +4,6 @@ Click the Test button to test the previously generated ISO. The QEMU † emulato
 
 Click on the delete icon in the header bar to delete an existing project.
 
-<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2002%20Project%20Page.png" width="800"/>
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2002%20Project%20Page.png" width="600"/>
 
 † QEMU is an open source machine emulator and virtualizer. See https://www.qemu.org for further information. You may report QEMU bugs at https://gitlab.com/qemu-project/qemu/-/issues.
