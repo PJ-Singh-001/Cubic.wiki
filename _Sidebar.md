@@ -12,7 +12,7 @@
   * [Kernel Tab](https://github.com/PJ-Singh-001/Cubic/wiki/Options-Page#kernel-tab)
   * [Preseed Tab](https://github.com/PJ-Singh-001/Cubic/wiki/Options-Page#preseed-tab)
   * [Boot Tab](https://github.com/PJ-Singh-001/Cubic/wiki/Options-Page#boot-tab)
-  * [Preseed Copy Page](https://github.com/PJ-Singh-001/Cubic/wiki/Preseed-Page)
+  * [Preseed Copy Page](https://github.com/PJ-Singh-001/Cubic/wiki/Preseed-Copy-Page)
   * [Boot Copy Page](https://github.com/PJ-Singh-001/Cubic/wiki/Boot-Copy-Page)
 * [Compression Page](https://github.com/PJ-Singh-001/Cubic/wiki/Compression-Page)
 * [Generate Page](https://github.com/PJ-Singh-001/Cubic/wiki/Generate-Page)
