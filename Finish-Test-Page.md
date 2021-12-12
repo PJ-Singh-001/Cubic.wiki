@@ -14,6 +14,8 @@ If the emulator could not be launched, the message, "Error. Unable to test the g
 
 Cubic automatically selects necessary parameters and options to start the emulator. System memory is allocated automatically based on available memory, while reserving at least 512 GB for the system. The emulator has access to all CPU cores and audio is delivered through a simulated Intel 82801AA AC97 Audio compatible sound card and a simulated Intel HD Audio Controller and HDA codec.
 
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2022%20Emulator.png" width="600"/>
+
 Ctrl-Alt-G or Ctrl-Alt can be used to toggle mouse capture, if necessary (such as when customizing a server ISO). The actual key combination will be shown at the top of the emulator window, whenever the mouse and keyboard input are captured by the emulator.
 
 When the emulator exits, Cubic will automatically navigate to the previous page. If you had clicked Test button on the Project page, Cubic will automatically navigate to the Project page. If you had clicked Test button on the Finish page, Cubic will automatically navigate to the Finish page.
