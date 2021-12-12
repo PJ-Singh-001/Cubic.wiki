@@ -1,5 +1,7 @@
 The Cubic Terminal Page is a virtual environment where you can customize your Linux file system. You will need to use the command line, but because you are logged in as a root user, you do not need to use sudo when typing commands.
 
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2008%20Terminal%20Page.png" width="600"/>
+
 When you are done making your changes, click the Next button. Remember, you can always come back to the terminal environment for this project to make additional customizations in the future.
 
 If you accidentally exit the virtual environment, it will automatically restart.
@@ -20,6 +22,8 @@ You may use the nano text editor to edit files. For example, to edit the sources
     nano /etc/apt/sources.list
 
 To exit nano, type <Ctrl><X> and you will be prompted to save the file. Type <Y> to save the file, and press <Enter> to accept the default file name. Otherwise, type <N> to cancel saving the file.
+
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/Cubic%2005%20Terminal%20Page%20Nano.png" width="600"/>
 
 You can copy files or directories into the current directory by dragging them onto the terminal window, by using the copy button in the header bar, or by using the right-click context menu. Although Cubic currently does not support copying files over the network, you can use the rcp or scp commands within the terminal environment to copy network files.
 
