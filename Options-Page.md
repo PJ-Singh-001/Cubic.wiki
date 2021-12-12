@@ -21,4 +21,4 @@ The Preseed Tab allows you to create, edit, or delete Preseed files.
 ## Boot Tab
 The Boot Tab allows you to update the boot parameters used while booting the customized Live ISO. These files are automatically updated to reflect the correct kernel files (vmlinuz and initrd).
 
-<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Options%20Page%20Boot%20Tab.png" width="600"/>
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Options%20Page%20Boot%20Tab%202.png" width="600"/>
