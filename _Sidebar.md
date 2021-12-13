@@ -1,3 +1,4 @@
+* [Install Cubic](https://github.com/PJ-Singh-001/Cubic/wiki/Install-Cubic)
 * [Start Page](https://github.com/PJ-Singh-001/Cubic/wiki/Start-Page)
 * [Migrate Page](https://github.com/PJ-Singh-001/Cubic/wiki/Migrate-Page)
 * [Project Page](https://github.com/PJ-Singh-001/Cubic/wiki/Project-Page)
