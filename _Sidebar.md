@@ -20,4 +20,3 @@
 * [Generate Page](https://github.com/PJ-Singh-001/Cubic/wiki/Generate-Page)
 * [Finish Page](https://github.com/PJ-Singh-001/Cubic/wiki/Finish-Page)
   * [Finish Test Page](https://github.com/PJ-Singh-001/Cubic/wiki/Finish-Test-Page)
-* [Delete Page](https://github.com/PJ-Singh-001/Cubic/wiki/Delete-Page)
