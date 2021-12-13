@@ -1,6 +1,12 @@
 Cubic supports Ubuntu 18.04.5 Bionic and above.
 
-    $ sudo apt-add-repository universe
-    $ sudo apt-add-repository ppa:cubic-wizard/release
-    $ sudo apt update
-    $ sudo apt install --no-install-recommends cubic
+Install Cubic using the following commands:
+
+    sudo apt-add-repository universe
+    sudo apt-add-repository ppa:cubic-wizard/release
+    sudo apt update
+    sudo apt install --no-install-recommends cubic
+
+On some systems you may first need to manually add the repository key:
+
+    sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys B7579F80E494ED3406A59DF9081525E2B4F1283B
