@@ -1,8 +1,8 @@
 The Cubic Options Page features three tabs:
 
-1. Kernel
-2. Preseed
-3. Boot
+1. [Kernel](https://github.com/PJ-Singh-001/Cubic/wiki/Options-Page#kernel-tab)
+2. [Preseed](https://github.com/PJ-Singh-001/Cubic/wiki/Options-Page#preseed-tab)
+3. [Boot](https://github.com/PJ-Singh-001/Cubic/wiki/Options-Page#boot-tab)
 
 ## Kernel Tab
 The Kernel Tab shows a list of additional kernels you may have installed to your customized Linux system, in the chroot environment. You can chose to use one of these as the boot kernel for your new live iso. It's a good idea to just accept the recommended default on this page.
