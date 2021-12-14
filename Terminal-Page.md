@@ -1,4 +1,4 @@
-The Cubic Terminal Page is a virtual environment where you can customize your Linux file system. You will need to use the command line, but because you are logged in as a root user, you do not need to use sudo when typing commands.
+The Cubic Terminal Page is a virtual environment where you can customize your Linux file system. You will need to use the command line, but because you are logged in as a root user, you do not need to use `sudo` when typing commands.
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Terminal%20Page.png" width="600"/>
 
@@ -6,7 +6,7 @@ When you are done making your changes, click the Next button. Remember, you can 
 
 If you accidentally exit the virtual environment, it will automatically restart.
 
-DNS lookups may not work in this environment, and you may not be able to use apt due to a "Name or service not known" error. This is because the link /etc/resolv.conf points to /run/systemd/resolve/stub-resolv.conf. But stub-resolv.conf does not exist.
+DNS lookups may not work in this environment, and you may not be able to use apt due to a "Name or service not known" error. This is because the link `/etc/resolv.conf` points to `/run/systemd/resolve/stub-resolv.conf`. But `stub-resolv.conf` does not exist.
 
 To resolve this, execute the following command...
 
@@ -21,13 +21,13 @@ You may use the nano text editor to edit files. For example, to edit the sources
 
     nano /etc/apt/sources.list
 
-To exit nano, type <Ctrl><X> and you will be prompted to save the file. Type <Y> to save the file, and press <Enter> to accept the default file name. Otherwise, type <N> to cancel saving the file.
+To exit nano, type <kbd>Ctrl</kbd>+<kbd>X</kbd> and you will be prompted to save the file. Type <kbd>Y</kbd> to save the file, and press <kbd>Enter</kbd> to accept the default file name. Otherwise, type <kbd>N</kbd> to cancel saving the file.
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Terminal%20Page%20Nano.png" width="600"/>
 
-You can copy files or directories into the current directory by dragging them onto the terminal window, by using the copy button in the header bar, or by using the right-click context menu. Although Cubic currently does not support copying files over the network, you can use the rcp or scp commands within the terminal environment to copy network files.
+You can copy files or directories into the current directory by dragging them onto the terminal window, by using the copy button in the header bar, or by using the right-click context menu. Although Cubic currently does not support copying files over the network, you can use the `rcp` or `scp` commands within the terminal environment to copy network files.
 
-The right-click context menu also allows you to select all text, copy text, and paste text in the terminal. Additionally, the keyboard shortcut Ctrl+Shift+A can be used to select all text, Ctrl+Shift+C can be used to copy text, and Ctrl+Shift+V can be used to paste text.
+The right-click context menu also allows you to select all text, copy text, and paste text in the terminal. Additionally, the keyboard shortcut <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd> can be used to select all text, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> can be used to copy text, and <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> can be used to paste text.
 
 Here is an example to copy additional wallpapers into your customized environment.
 
@@ -35,4 +35,4 @@ Here is an example to copy additional wallpapers into your customized environmen
 
 Then simply drag the new wallpapers onto the Cubic window.
 
-Tip: Be sure to list the new wallpapers in an XML file under /usr/share/gnome-background-properties, so they will be listed in the Change Background dialog when the user right-clicks on his/her desktop.
+Tip: Be sure to list the new wallpapers in an XML file under `/usr/share/gnome-background-properties`, so they will be listed in the Change Background dialog when the user right-clicks on his/her desktop.
