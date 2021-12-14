@@ -1,4 +1,5 @@
 * [About Cubic](https://github.com/PJ-Singh-001/Cubic/wiki/About-Cubic)
+* [Donate to Cubic](https://github.com/PJ-Singh-001/Cubic/wiki/Donate-to-Cubic)
 * [Install Cubic](https://github.com/PJ-Singh-001/Cubic/wiki/Install-Cubic)
 * [Start Page](https://github.com/PJ-Singh-001/Cubic/wiki/Start-Page)
 * [Migrate Page](https://github.com/PJ-Singh-001/Cubic/wiki/Migrate-Page)
