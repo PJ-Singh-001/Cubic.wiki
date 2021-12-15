@@ -15,6 +15,6 @@ Generally, algorithms listed towards the top left of the chart deliver less comp
 
 Algorithms listed towards the bottom right of the chart tend to deliver more compression, so the resulting file size is smaller. But the compression tends to take longer and use more CPU resources.
 
-The final disk image produced by Cubic includes the compressed Linux file system and other files. Cubic supports ISOs up to 8 Terabytes in size, but if you need a smaller *.iso file to fit on your media, such as CD, DVD, or USB stick, selecting a higher compression algorithm on may contribute to a smaller final disk image.
+The final disk image produced by Cubic includes the compressed Linux file system and other files. Cubic supports ISOs up to 8 Terabytes in size, but if you need a smaller `*.iso` file to fit on your media, such as CD, DVD, or USB stick, selecting a higher compression algorithm on may contribute to a smaller final disk image.
 
 Note that the relative ordering of the algorithms listed on Cubic's Compression page is representative and may vary based on the files being compressed and on your system hardware. For example, gzip may take longer than zstd on some machines, so it may be useful to experiment with different algorithms to identify the most appropriate one for your needs.
