@@ -4,7 +4,7 @@ Note: It is not recommended to run Cubic inside a virtual machine, because the Q
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Project%20Test%20Page.png" width="600"/>
 
-The Cubic Test page displays information about the ISO running in the emulator, including the custom disk file name, directory path, checksum, checksum file name, version, volume id, release, and disk name. If you clicked the Test button on the Project page, this information will reflect the previously generated disk image, and may not match your changes on the Project page. If you clicked the Test button on the Finish page, this information will reflect the newly generated disk image and will match your changes on the Project page.
+The Cubic Test page displays information about the ISO running in the emulator, including the custom disk file name, directory path, version, volume id, release, and disk name. If you clicked the Test button on the Project page, this information will reflect the previously generated disk image, and may not match your changes on the Project page. If you clicked the Test button on the Finish page, this information will reflect the newly generated disk image and will match your changes on the Project page.
 
 Clicking the folder icon next to the custom disk file name opens a file browser displaying this file. Clicking the folder icon next to the checksum file name opens a file browser displaying this file.
 
