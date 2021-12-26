@@ -8,8 +8,8 @@ Then simply drag the new wallpapers onto the Cubic window.
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Terminal%20Copy%20Page.png" width="600"/>
 
-Tip: Be sure to list the new wallpapers in an XML file under /usr/share/gnome-background-properties, so they will be listed in the Change Background dialog when the user right-clicks on his/her desktop.
+Tip: Be sure to list the new wallpapers in an XML file under /usr/share/gnome-background-properties, so they will be listed in the Change Background dialog when the user right-clicks on their desktop.
 
-Note that the Cubic GUI currently does not support copying files over the network, but you can use the rcp or scp commands from within the terminal environment.
+Note that the Cubic GUI currently does not support copying files over the network, but you can use the `rcp` or `scp` commands from within the terminal environment.
 
 This page will automatically transition to the next page when it is done.
