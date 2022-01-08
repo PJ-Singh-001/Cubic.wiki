@@ -20,6 +20,6 @@ Ctrl-Alt-G or Ctrl-Alt can be used to toggle mouse capture, if necessary (such a
 
 When the emulator exits, Cubic will automatically navigate to the previous page. If you had clicked Test button on the Project page, Cubic will automatically navigate to the Project page. If you had clicked Test button on the Finish page, Cubic will automatically navigate to the Finish page.
 
-The emulator may be exited by shutting down the OS being tested or by clicking the "Stop" button on the this page. Note that exiting Cubic also exits the emulator.
+The emulator may be exited by shutting down the OS being tested or by clicking the "Stop" button on this page. Note that exiting Cubic also exits the emulator.
 
 † QEMU is an open source machine emulator and virtualizer. See https://www.qemu.org for further information. You may report QEMU bugs at https://gitlab.com/qemu-project/qemu/-/issues.
