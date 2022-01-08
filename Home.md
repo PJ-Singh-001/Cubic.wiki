@@ -1,6 +1,7 @@
 **Click on a page below or select an item from the menu at the right to learn more.**
 
 [<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Start%20Page.png" alt="Start Page" width="256"/>](https://github.com/PJ-Singh-001/Cubic/wiki/Start-Page)
+[<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Migrate%20Page.png" alt="Migrate Page" width="256"/>](https://github.com/PJ-Singh-001/Cubic/wiki/Migrate-Page)
 [<img src="https://github.com/PJ-Singh-001/Cubic/raw/release/screenshots/Cubic%20Project%20Page%20Existing%20Project.png" alt="Project Page" width="256"/>](https://github.com/PJ-Singh-001/Cubic/wiki/Project-Page)
 [<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Project%20Test%20Page.png" alt="Project Test Page" width="256"/>](https://github.com/PJ-Singh-001/Cubic/wiki/Project-Test-Page)
 [<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Delete%20Page.png" alt="Delete Page" width="256"/>](https://github.com/PJ-Singh-001/Cubic/wiki/Delete-Page)
