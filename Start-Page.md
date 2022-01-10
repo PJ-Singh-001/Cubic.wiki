@@ -1,7 +1,8 @@
 On the Cubic Start Page, select a directory for your customization project.
-Create a new folder for your project using the file chooser dialog, if needed.
 
 Each Cubic project must have its own project directory.
+
+Create a new folder for your project using the file chooser dialog, if needed.
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Start%20Page.png" width="600"/>
 
