@@ -1,4 +1,4 @@
-Cubic supports distributions based on Ubuntu 18.04.5 Bionic and above.
+Cubic runs on distributions based on Ubuntu 18.04.5 Bionic and above.
 
 Install Cubic using the following commands:
 
