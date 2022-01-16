@@ -33,3 +33,5 @@ The `cubic` command accepts three optional arguments:
 - `-V, --version`
 
     Prints the Cubic version, author, and website, and exits.
+
+Because Cubic is graphical user interface application it may not be run using `sudo` or as `root`.
