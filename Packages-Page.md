@@ -1,4 +1,6 @@
-The Cubic Packages Page lists all packages installed in your customized Linux file system. The packages with a check mark next to them are flagged to be automatically removed by the "Ubiquity live CD installer".
+The Cubic Packages Page lists all packages installed in your customized Linux file system. The Packages Page is only shown if [Ubiquity](https://packages.ubuntu.com/impish/ubiquity) is installed in the customized system.
+
+Packages with a check mark next to them are flagged to be automatically removed by the "Ubiquity live CD installer".
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Packages%20Page.png" width="600"/>
 
