@@ -7,7 +7,7 @@ Install Cubic using the following commands:
     sudo apt update
     sudo apt install --no-install-recommends cubic
 
-Note: The `--no-install-recommends` option should be used to prevent packages that Cubic depends on from installing additional unnecessary software.
+Note: The `--no-install-recommends` option should be used to prevent the packages that Cubic depends on from installing additional unnecessary software.
 
 On some systems you may first need to manually add the repository key for Cubic:
 
