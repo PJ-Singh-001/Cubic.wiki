@@ -2,7 +2,7 @@ The Cubic Terminal Page is a virtual environment where you can customize your Li
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Terminal%20Page.png" width="600"/>
 
-Note that there are **no** active services in this virtual environment, as you would find in an actual running OS. This is because the terminal in Cubic is not a "running" OS. It is just a secure, isolated file system that you have root access to, in order to edit, add, or delete files. Thus, services such as `systemd`, `X11`, `snapd`, etc. can not run in the virtual environment in Cubic.
+Note that there are no active services in this virtual environment, as you would find in an actual running OS. This is because the terminal in Cubic is not a "running" OS. It is just a secure, isolated file system that you have root access to, in order to edit, add, or delete files. Thus, services such as `systemd`, `X11`, `snapd`, etc. can not run in the virtual environment in Cubic.
 
 Any changes you make to the file system are applied immediately. When you are done making your changes, click the Next button. Remember, you can always come back to the terminal environment for this project to make additional customizations in the future.
 
