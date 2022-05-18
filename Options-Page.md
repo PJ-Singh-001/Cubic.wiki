@@ -5,9 +5,11 @@ The Cubic Options Page features three tabs:
 3. [Boot](https://github.com/PJ-Singh-001/Cubic/wiki/Options-Page#boot-tab)
 
 ## Kernel Tab
-The Kernel Tab shows a list of additional kernels you may have installed to your customized Linux system, in the chroot environment. You can chose to use one of these as the boot kernel for your new live iso. It's a good idea to just accept the recommended default on this page.
+If you have installed additional kernels in the [virtual environment](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page), they will be listed on the Kernel Tab. You can chose to use one of these as the boot kernel for your new live ISO. It's a good idea to just accept the recommended default on this page.
 
-This is **not** the kernel that your customized Linux system will use. *This kernel will only be used to bootstrap your new Live ISO.* Your customized Linux system will use the kernel you installed and configured as default on the Terminal page, usually the last kernel you installed.
+This is **not** the kernel that your customized Linux system will use. *This kernel will only be used to bootstrap your new Live ISO.*
+
+Regardless of which kernel you select on this page to bootstrap your Live ISO, your customized Linux system will use the kernel you installed and configured as default in the [virtual environment](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page). (The default kernel is usually the last kernel you have installed).
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Options%20Page%20Kernel%20Tab.png" width="600"/>
 
