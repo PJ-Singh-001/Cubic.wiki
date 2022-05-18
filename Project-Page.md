@@ -1,4 +1,6 @@
-On the Cubic Project Page, click on the folder icon in the Original section to select an ISO image to customize. Information about your project will be automatically filled out for you. You can change information about your customized ISO, or you can accept the recommended defaults. If you chose to change some of the values, the related parameters will automatically be updated as you type. The Undo and Redo buttons only affect the fields in the Custom section. The Refresh button allows you to update the version of your new ISO to today's date, and clicking this button will replace all occurrences of the old version in the Custom fields with the new version.
+On the Cubic Project Page, click on the folder icon in the Original section to select an ISO image to customize. Information about your project will be automatically filled out for you. You can change information about your customized ISO, or you can accept the recommended defaults.
+
+If you chose to change some of the values, the related parameters will automatically be updated as you type. The Undo and Redo buttons only affect the fields in the Custom section. The Refresh button allows you to update the version of your new ISO to today's date, and clicking this button will replace all occurrences of the old version in the Custom fields with the new version.
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Project%20Page.png" width="600"/>
 
