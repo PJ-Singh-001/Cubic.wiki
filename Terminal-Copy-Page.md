@@ -1,4 +1,4 @@
-You can copy files or directories into the current directory by dragging them onto the terminal window, using the right-click context menu, or by clicking the Copy files button in the header bar . Note that the context menu also allows you to copy or paste text in the terminal (Ctrl-Shift-C and Ctrl-Shift-V can also be used to copy or paste text).
+You can copy files or directories into the current directory by dragging them onto the terminal window, using the right-click context menu, or by clicking the Copy files button in the header bar . Note that the context menu also allows you to copy or paste text in the terminal (<kbd>Ctrl</kbd>-<kbd>Shift</kbd>-<kbd>C</kbd> and <kbd>Ctrl</kbd>-<kbd>Shift</kbd>-<kbd>V</kbd> can also be used to copy or paste text).
 
 Here is an example to copy additional wallpapers into your customized environment.
 
