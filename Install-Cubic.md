@@ -17,29 +17,23 @@ On some systems you may first need to manually add the repository key for Cubic:
 
 ### Debian
 
- 1. Make sure you have `dpkg` version 1.21 or higher.
+Install `dpkg` version 1.21 or higher. Note that Debian `bookworm` already includes `dpkg` version 1.21.20. 
 
-    Debian `bookworm` already includes `dpkg` version 1.21.20, so you can skip this step if you are running Debian `bookworm` or newer.
+If you are running Debian `bullseye`, you can temporarily use the `bookworm` repositories to install `dpkg` version 1.21.20 and its required (newer) dependencies. _However, be careful with this hack, as this may break your system._
 
-    However, if you are running Debian `bullseye`, you will need to install `dpkg` version 1.21.20 and its required (newer) dependencies as well.
+    cd /etc/apt
+    cp sources.list sources.list.original
+    sed -i "s|bullseye|bookworm|g" sources.list
+    apt update
 
-    I temporarily used the `bookworm` repositories to do make sure I got all of the necessary packages.
+    apt install dpkg
 
-    _However, be careful with this hack, as this may break your system._
+    cp sources.list.original sources.list
+    apt update
 
-        cd /etc/apt
-        cp sources.list sources.list.original
-        sed -i "s|bullseye|bookworm|g" sources.list
-        apt update
+Once you have `dpkg` version 1.21 or higher, install Cubic.
 
-        apt install dpkg
-
-        cp sources.list.original sources.list
-        apt update
-
- 2. Install Cubic.
-
-        apt-add-repository ppa:cubic-wizard/release
-        apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 081525E2B4F1283B
-        apt update
-        apt install cubic
+    apt-add-repository ppa:cubic-wizard/release
+    apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 081525E2B4F1283B
+    apt update
+    apt install cubic
