@@ -1,6 +1,6 @@
 Cubic runs on distributions based on Ubuntu 18.04.5 Bionic and above.
 
-### Ubuntu and Derivatives
+### <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/ubuntu-logo.png" height="48"/> Ubuntu and Derivatives
 
 Install Cubic using the following commands:
 
@@ -15,7 +15,7 @@ On some systems you may first need to manually add the repository key for Cubic:
 
     sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys B7579F80E494ED3406A59DF9081525E2B4F1283B
 
-### Debian
+### <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/debian-logo.png" height="32"/> Debian
 
 Install `dpkg` version 1.21 or higher. Note that Debian `bookworm` already includes `dpkg` version 1.21.20. 
 
