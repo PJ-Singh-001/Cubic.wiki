@@ -15,7 +15,7 @@ On some systems you may first need to manually add the repository key for Cubic:
 
     sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys B7579F80E494ED3406A59DF9081525E2B4F1283B
 
-### <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/debian-logo.png" height="32"/> Debian
+### <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/debian-logo.png" height="32"/> Debian and Derivatives
 
 Install `dpkg` version 1.21 or higher. Note that Debian `bookworm` already includes `dpkg` version 1.21.20. 
 
