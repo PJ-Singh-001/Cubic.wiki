@@ -6,7 +6,7 @@ Packages with a check mark next to them are flagged to be automatically removed 
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Packages%20Page.png" width="600"/>
 
-The minimal install option was introduced in Ubuntu 18.04. If your installer supports both Typical and Minimal installs, you will see two columns with check boxes, but you can remove the minimal install option by turning off the "＋Minimal" switch in the header bar. If your installer does not support Minimal installs, or you have turned off the "＋Minimal" switch in the header bar, you will see one column with check boxes for a Typical install.
+The minimal install option was introduced in Ubuntu 18.04. If your installer supports both Typical and Minimal installs, you will see two columns with check boxes. You can remove the minimal install option by turning off the "＋Minimal" switch in the header bar. If your installer does not support Minimal installs, or you have turned off the "＋Minimal" switch in the header bar, you will see one column with check boxes for a Typical install.
 
 Packages that are checked will be removed once the OS has been installed. If you do not want Ubiquity to remove a package, simply un-check that package. When you select a package to be removed for a Typical install, the package will automatically be removed for a Minimal install as well.
 
