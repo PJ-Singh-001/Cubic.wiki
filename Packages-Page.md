@@ -1,8 +1,8 @@
 The Cubic Packages Page lists all packages installed in your customized Linux file system. This page is only shown if [Ubiquity](https://packages.ubuntu.com/bionic/ubiquity) is installed.
 
-This page is _not_ used to install or remove packages from your customized Linux file system. Instead, you must use `apt install` or `apt remove` on the [Terminal Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page) to add or remove packages.
+This page is used to configure the the behavior of the Ubiquity installer. Packages with a check mark next to them will be automatically removed by Ubiquity. Although all packages listed on this page will be available in the customized Live environment, check marked packages will not be available in your installed OS.
 
-Packages with a check mark next to them are flagged to be automatically removed by the Ubiquity installer. Thus, all packages listed will be available when you boot into the Live environment using the customized ISO, but will not be available when you install your customized OS.
+This page is _not_ used to install or remove packages from your customized Linux file system. Instead, you must use `apt install` or `apt remove` on the [Terminal Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page) to add or remove packages.
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Packages%20Page.png" width="600"/>
 
