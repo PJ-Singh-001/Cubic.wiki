@@ -8,7 +8,7 @@ Five † options are offered on this page.
 2. lzo (Lempel–Ziv–Oberhumer algorithm)
 3. gzip (default GNU DEFLATE algorithm)
 4. zstd (Zstandard algorithm)
-5. xz (new version of the Lempel–Ziv–Markov chain algorithm)
+5. xz (Lempel–Ziv–Markov chain algorithm)
 
 Generally, algorithms listed towards the top left of the chart deliver less compression, so the resulting file size is larger. But the compression tends to complete faster and use less CPU resources.
 
