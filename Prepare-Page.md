@@ -1,4 +1,4 @@
-The Cubic Packages Page automatically analyzes your customizations and prepares advanced options for the next steps in the customization process:
+The Cubic Prepare Page automatically analyzes your customizations and prepares advanced options for the next steps in the customization process:
 
 * Identify disk boot kernels
 * Identify installed packages
