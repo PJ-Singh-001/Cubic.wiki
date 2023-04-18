@@ -1,4 +1,6 @@
-Cubic runs on distributions based on Ubuntu 18.04.5 Bionic and above.
+Cubic runs on distributions based on Ubuntu 18.04.5 Bionic Beaver and above.
+
+Cubic can be used to customize all versions of Ubuntu from 14.04 Trusty Tahr and above.
 
 ### <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/ubuntu-logo.png" height="48"/> Ubuntu and Derivatives
 
