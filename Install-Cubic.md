@@ -2,12 +2,6 @@ Cubic runs on distributions based on:
 - Ubuntu 18.04.5 Bionic Beaver and above
 - Debian 11 Bullseye and above
 
-Cubic can be used to customize:
-- All versions of Ubuntu from 14.04 Trusty Tahr and above
-- Most distributions based on Ubuntu from 14.04 Trusty Tahr and above
-- All versions of Debian from 14.04 Trusty Tahr and above
-- Many distributions based on Debian
-
 ### <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/ubuntu-logo.png" height="48"/> Ubuntu and Derivatives
 
 Install Cubic using the following commands:
