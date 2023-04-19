@@ -1,4 +1,4 @@
-Cubic runs on distributions based on:
+Cubic can be installed on distributions based on:
 - Ubuntu 18.04.5 Bionic Beaver and above
 - Debian 11 Bullseye and above
 
