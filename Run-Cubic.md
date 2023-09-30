@@ -8,7 +8,7 @@ Since Cubic is a graphical user interface application, this is the preferred way
 ## Command Line
 Cubic can also be started by using the command-line.
 
-    cubic [-h] [-v] [-V] [directory] [iso]
+    cubic [-h] [-l] [-v] [-V] [directory] [iso]
 
 The `cubic` command accepts two optional positional arguments:
 
@@ -20,11 +20,17 @@ The `cubic` command accepts two optional positional arguments:
 
     The original ISO file for a new project. If `directory` is an existing project, this argument will be ignored.
 
-The `cubic` command accepts three optional arguments:
+The `cubic` command accepts four optional arguments:
 
 - `-h, --help`
 
     Shows the help message and exits.
+
+- `-l, --log`
+
+    Outputs a formatted log to the project directory.
+
+    (The log does not include Cubic startup information because a project directory must be selected first. To view Cubic startup information use `-v` or `--verbose` to show output on the console.)
 
 - `-v, --verbose`
 
