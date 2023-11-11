@@ -38,7 +38,7 @@ If you are running Debian `bullseye`, you can temporarily use the `bookworm` rep
 Once you have `dpkg` version 1.21 or higher, install Cubic.
 
     echo "deb https://ppa.launchpadcontent.net/cubic-wizard/release/ubuntu/ jammy main" | tee /etc/apt/sources.list.d/cubic-wizard-release.list
-    apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 081525E2B4F1283B
+    sudo curl -S "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x081525e2b4f1283b" | sudo gpg --batch --yes --dearmor --output /etc/apt/trusted.gpg.d/cubic-wizard-ubuntu-release.gpg
     apt update
     apt install cubic
 
