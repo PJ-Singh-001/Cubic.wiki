@@ -2,6 +2,8 @@ Cubic can be installed on distributions based on:
 - Ubuntu 18.04.5 Bionic Beaver and above
 - Debian 11 Bullseye and above
 
+_Security Alert: If you choose to install Cubic, please be aware that Cubic uses root privileges to perform certain tasks, such as mounting and unmounting ISO images, launching the Cubic Virtual Environment, or extracting and generating compressed Linux file systems. As a result, some components of Cubic may be exploited by unscrupulous actors to perform actions on your system without needing to provide a root password. If you are concerned about this issue, you may isolate your host system by installing and running Cubic inside a virtual environment such as Virtual Box. Approaches to mitigate this vulnerability are currently under consideration. Please see [Issue #321](https://github.com/PJ-Singh-001/Cubic/issues/321) for further information._
+
 ### <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/ubuntu-logo.png" height="48"/> Ubuntu and Derivatives
 
 Install Cubic using the following commands:
