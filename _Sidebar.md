@@ -8,6 +8,7 @@
 **Cubic Pages**
 
 * [Start Page](https://github.com/PJ-Singh-001/Cubic/wiki/Start-Page)
+* [Alert Page](https://github.com/PJ-Singh-001/Cubic/wiki/Alert-Page)
 * [Migrate Page](https://github.com/PJ-Singh-001/Cubic/wiki/Migrate-Page)
 * [Project Page](https://github.com/PJ-Singh-001/Cubic/wiki/Project-Page)
   * [Project Test Page](https://github.com/PJ-Singh-001/Cubic/wiki/Project-Test-Page)
