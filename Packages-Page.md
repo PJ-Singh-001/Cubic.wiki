@@ -1,4 +1,4 @@
-The Cubic Packages Page lists all packages installed in your customized Linux file system. This page is only shown if [Ubiquity](https://packages.ubuntu.com/bionic/ubiquity) is installed. For Ubuntu Server 21.10 and Ubuntu Desktop 23.04, this page will not be shown.
+The Cubic Packages Page lists all packages installed in your customized Linux file system. This page is only shown if [Ubiquity](https://packages.ubuntu.com/bionic/ubiquity) is installed. For Ubuntu Server 21.10 (or newer) and Ubuntu Desktop 23.04 (or newer), this page will not be shown.
 
 This page is used to configure the the behavior of the Ubiquity installer. Packages with a check mark next to them will be automatically removed by Ubiquity. Although all packages listed on this page will be available in the customized Live environment, check marked packages will not be available in your installed OS.
 
