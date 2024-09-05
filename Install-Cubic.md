@@ -6,24 +6,43 @@ _Security Alert: If you choose to install Cubic, please be aware that Cubic uses
 
 ### <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/ubuntu-logo.png" height="48"/> Ubuntu and Derivatives
 
-Install Cubic using the following commands:
+On some systems you may first need to manually add the repository key for Cubic. (Usually this is not necessary in Ubuntu).
+
+    sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys B7579F80E494ED3406A59DF9081525E2B4F1283B
+
+Install Cubic using the following commands.
 
     sudo apt-add-repository universe
     sudo apt-add-repository ppa:cubic-wizard/release
     sudo apt update
     sudo apt install --no-install-recommends cubic
 
-Note: The `--no-install-recommends` option should be used to prevent the packages that Cubic depends on from installing additional unnecessary software.
+The `--no-install-recommends` option prevents superfluous packages from being installed.
 
-On some systems you may first need to manually add the repository key for Cubic:
-
-    sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys B7579F80E494ED3406A59DF9081525E2B4F1283B
 
 ### <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/debian-logo.png" height="32"/> Debian and Derivatives
 
-Install `dpkg` version 1.21 or higher. Note that Debian `bookworm` already includes `dpkg` version 1.21.20. 
+__For Debian Bookworm (and newer):__
 
-If you are running Debian `bullseye`, you can temporarily use the `bookworm` repositories to install `dpkg` version 1.21.20 and its required (newer) dependencies. _However, be careful with this hack, as this may break your system._
+Install `dpkg` version 1.21.22 using the following commands.
+
+    sudo apt update
+    sudo apt install --no-install-recommends dpkg
+
+Install Cubic using the following commands:
+
+    echo "deb https://ppa.launchpadcontent.net/cubic-wizard/release/ubuntu/ noble main" | sudo tee /etc/apt/sources.list.d/cubic-wizard-release.list
+    curl -S "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x081525e2b4f1283b" | sudo gpg --batch --yes --dearmor --output /etc/apt/trusted.gpg.d/cubic-wizard-ubuntu-release.gpg
+    sudo apt update
+    sudo apt install --no-install-recommends cubic
+
+The `--no-install-recommends` option prevents superfluous packages from being installed.
+
+__For Debian Bullseye:__
+
+If you are running Debian `bullseye`, you can temporarily use the `bookworm` repositories to install newer versions of the `dpkg` and `squashfs-tools` packages, which are required for Cubic to run properly. _However, be careful with this hack, as this may break your system._
+
+Install `dpkg` version 1.21.22 from Debian `bookworm` (instead of version 1.20.13 available in the `bullseye` repositories), and install `squashfs-tools` version 1:4.5.1 from Debian `bookworm` (instead of version 1:4.4 available in the `bullseye` repositories):
 
     cd /etc/apt
     sudo cp sources.list sources.list.original
@@ -36,13 +55,11 @@ If you are running Debian `bullseye`, you can temporarily use the `bookworm` rep
     sudo mv sources.list.original sources.list
     sudo apt update
 
-(Remember to use `sudo` for the above commands, if you are not `root`).
-
-Once you have `dpkg` version 1.21 or higher, install Cubic.
+Install Cubic using the following commands.
 
     echo "deb https://ppa.launchpadcontent.net/cubic-wizard/release/ubuntu/ noble main" | sudo tee /etc/apt/sources.list.d/cubic-wizard-release.list
     curl -S "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x081525e2b4f1283b" | sudo gpg --batch --yes --dearmor --output /etc/apt/trusted.gpg.d/cubic-wizard-ubuntu-release.gpg
     sudo apt update
     sudo apt install --no-install-recommends cubic
 
-(Remember to use `sudo` for the `tee` and `apt` commands, if you are not `root`).
+The `--no-install-recommends` option prevents superfluous packages from being installed.
