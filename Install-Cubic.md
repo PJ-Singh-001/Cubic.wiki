@@ -30,7 +30,7 @@ If you are running Debian `bullseye`, you can temporarily use the `bookworm` rep
     sudo sed -i "s|bullseye|bookworm|g" sources.list
     sudo apt update
 
-    sudo apt install dpkg
+    sudo apt install --no-install-recommends dpkg
     sudo apt install --no-install-recommends squashfs-tools
 
     sudo mv sources.list.original sources.list
