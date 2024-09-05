@@ -31,17 +31,18 @@ If you are running Debian `bullseye`, you can temporarily use the `bookworm` rep
     sudo apt update
 
     sudo apt install dpkg
+    sudo apt install --no-install-recommends squashfs-tools
 
-    sudo cp sources.list.original sources.list
+    sudo mv sources.list.original sources.list
     sudo apt update
 
 (Remember to use `sudo` for the above commands, if you are not `root`).
 
 Once you have `dpkg` version 1.21 or higher, install Cubic.
 
-    echo "deb https://ppa.launchpadcontent.net/cubic-wizard/release/ubuntu/ jammy main" | sudo tee /etc/apt/sources.list.d/cubic-wizard-release.list
+    echo "deb https://ppa.launchpadcontent.net/cubic-wizard/release/ubuntu/ noble main" | sudo tee /etc/apt/sources.list.d/cubic-wizard-release.list
     curl -S "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x081525e2b4f1283b" | sudo gpg --batch --yes --dearmor --output /etc/apt/trusted.gpg.d/cubic-wizard-ubuntu-release.gpg
     sudo apt update
-    sudo apt install cubic
+    sudo apt install --no-install-recommends cubic
 
 (Remember to use `sudo` for the `tee` and `apt` commands, if you are not `root`).
