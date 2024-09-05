@@ -6,7 +6,7 @@ _Security Alert: If you choose to install Cubic, please be aware that Cubic uses
 
 ### <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/ubuntu-logo.png" height="48"/> Ubuntu and Derivatives
 
-On some systems you may first need to manually add the repository key for Cubic. (Usually this is not necessary in Ubuntu).
+On some systems you may first need to manually add the repository key for Cubic. (Usually this is not necessary on Ubuntu).
 
     sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys B7579F80E494ED3406A59DF9081525E2B4F1283B
 
