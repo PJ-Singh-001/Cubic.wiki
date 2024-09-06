@@ -33,6 +33,7 @@ Install Cubic using the following commands.
 
     echo "deb https://ppa.launchpadcontent.net/cubic-wizard/release/ubuntu/ noble main" | sudo tee /etc/apt/sources.list.d/cubic-wizard-release.list
     curl -S "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x081525e2b4f1283b" | sudo gpg --batch --yes --dearmor --output /etc/apt/trusted.gpg.d/cubic-wizard-ubuntu-release.gpg
+
     sudo apt update
     sudo apt install --no-install-recommends cubic
 
@@ -40,9 +41,9 @@ The `--no-install-recommends` option prevents superfluous packages from being in
 
 __For Debian Bullseye:__
 
-If you are running Debian `bullseye`, you can temporarily use the `bookworm` repositories to install newer versions of the `dpkg` and `squashfs-tools` packages, which are required to install and run Cubic. _However, be careful with this hack, as this may break your system._
+If you are running Debian `bullseye`, you can temporarily use the `bookworm` repositories to install a newer version of the `dpkg` package that is required to install Cubic. _However, be careful with this hack, as this may break your system._
 
-Install `dpkg` version 1.21.22 from Debian `bookworm` (instead of version 1.20.13 available in the `bullseye` repositories), and install `squashfs-tools` version 1:4.5.1 from Debian `bookworm` (instead of version 1:4.4 available in the `bullseye` repositories).
+Install `dpkg` version 1.21.22 from the Debian `bookworm` repositories using the following commands (instead of version 1.20.13, available in the `bullseye` repositories).
 
     cd /etc/apt
     sudo cp sources.list sources.list.original
@@ -50,7 +51,6 @@ Install `dpkg` version 1.21.22 from Debian `bookworm` (instead of version 1.20.1
     sudo apt update
 
     sudo apt install --no-install-recommends dpkg
-    sudo apt install --no-install-recommends squashfs-tools
 
     sudo mv sources.list.original sources.list
     sudo apt update
@@ -59,6 +59,7 @@ Install Cubic using the following commands.
 
     echo "deb https://ppa.launchpadcontent.net/cubic-wizard/release/ubuntu/ noble main" | sudo tee /etc/apt/sources.list.d/cubic-wizard-release.list
     curl -S "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x081525e2b4f1283b" | sudo gpg --batch --yes --dearmor --output /etc/apt/trusted.gpg.d/cubic-wizard-ubuntu-release.gpg
+
     sudo apt update
     sudo apt install --no-install-recommends cubic
 
