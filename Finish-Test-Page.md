@@ -1,6 +1,6 @@
 The QEMU † emulator allows you view and verify your customizations. It will launch automatically and boot the generated ISO for testing purposes.
 
-While customizing newer versions of Ubuntu (Ubuntu Server Groovy Gorilla 21.10 and newer, Ubuntu Desktop 23.04 Lunar Lobster and newer), some of your customizations may not be visible in the Live Environment because the overlay file system (that contains the Subiquity Installer snap package) may obscure your changes. However, when you install your modified OS, the "overlay" file system is not copied onto your computer, and the customizations you made on the [Terminal page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page) will be installed.
+While customizing newer versions of Ubuntu (Ubuntu Server Groovy Gorilla 21.10 and newer, Ubuntu Desktop 23.04 Lunar Lobster and newer), some of your customizations may not be visible in the Live Environment because the "overlay" file system (that contains the Subiquity Installer snap package) may obscure your changes. However, when you install your modified OS, the "overlay" file system is not copied onto your computer, and the customizations you made on the [Terminal page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page) will be installed.
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Project%20Test%20Page.png" width="600"/>
 
