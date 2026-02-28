@@ -43,7 +43,7 @@ _Due to [Launchpad Bug, Policy will reject signature](https://bugs.launchpad.net
  3. Set up a tool to handle Deb files along with their dependencies.
 
         sudo apt -q update
-        sudo install -q gdebi-core
+        sudo apt install -q gdebi-core
 
  4. Install Cubic.
 
