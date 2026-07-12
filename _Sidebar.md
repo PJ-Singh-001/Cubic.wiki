@@ -14,6 +14,7 @@
   * [Project Test Page](https://github.com/PJ-Singh-001/Cubic/wiki/Project-Test-Page)
 * [Delete Page](https://github.com/PJ-Singh-001/Cubic/wiki/Delete-Page)
 * [Extract Page](https://github.com/PJ-Singh-001/Cubic/wiki/Extract-Page)
+* [Snaps Page](https://github.com/PJ-Singh-001/Cubic/wiki/Snaps-Page)
 * [Terminal Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page)
   * [Terminal Copy Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Copy-Page)
 * [Prepare Page](https://github.com/PJ-Singh-001/Cubic/wiki/Prepare-Page)
