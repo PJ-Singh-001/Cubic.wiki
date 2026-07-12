@@ -6,6 +6,7 @@
 [<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Project%20Test%20Page.png" alt="Project Test Page" width="256"/>](https://github.com/PJ-Singh-001/Cubic/wiki/Project-Test-Page)
 [<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Delete%20Page.png" alt="Delete Page" width="256"/>](https://github.com/PJ-Singh-001/Cubic/wiki/Delete-Page)
 [<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Extract%20Page.png" alt="Extract Page" width="256"/>](https://github.com/PJ-Singh-001/Cubic/wiki/Extract-Page)
+[<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Snaps%20Page.png" alt="Snaps Page" width="256"/>](https://github.com/PJ-Singh-001/Cubic/wiki/Snaps-Page)
 [<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Terminal%20Page.png" alt="Terminal Page" width="256"/>](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page)
 [<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Terminal%20Copy%20Page.png" alt="Terminal Copy Page" width="256"/>](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Copy-Page)
 [<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Prepare%20Page.png" alt="Prepare Page" width="256"/>](https://github.com/PJ-Singh-001/Cubic/wiki/Prepare-Page)
