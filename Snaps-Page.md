@@ -1,3 +1,5 @@
+**THIS FEATURE HAS NOT BEEN RELEASED YET**
+
 The Snaps Page allows you to **remove** existing Snap packages.
 
 1. On the Snaps Page, select the Snap package(s) you want to remove.
@@ -27,7 +29,7 @@ apt remove --purge firefox
 
 ### Don’t interrupt the process:
 While Cubic is removing Snap packages:
-- Do not cancel by clicking the <kbd>❬Back</kbd> button.
+- Do not cancel by clicking the <kbd>❬Back</kbd> button. (Note <kbd>❬Back</kbd> button has been disabled to prevent this).
 - Do not exit Cubic.
 
 Interrupting the process may leave your customized filesystem in an inconsistent state.
