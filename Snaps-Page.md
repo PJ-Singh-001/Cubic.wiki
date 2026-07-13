@@ -22,7 +22,7 @@ Once the selected Snaps are removed, Cubic will automatically transition to the 
 
 On the [Terminal Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page), you must manually remove any `deb` packages related to the removed Snap apps. For example, if you removed the Firefox Snap, remove the corresponding Debian package using:
 ```bash
-apt remove firefox
+apt remove --purge firefox
 ```
 
 ### Don’t interrupt the process:
