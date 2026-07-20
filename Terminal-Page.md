@@ -58,7 +58,7 @@ Snaps cannot be installed using Cubic. However, you can use this technique to re
 
 For these versions of Ubuntu, do not remove `snapd` because Ubuntu's installer is a snap app that requires this package.
 
-Manually remove any related deb packages for any snap packages you removed on the previous [Snaps page](https://github.com/PJ-Singh-001/Cubic/wiki/Snaps-Page). For example,...
+Manually remove any related deb packages associated to the snap packages you removed on the previous [Snaps page](https://github.com/PJ-Singh-001/Cubic/wiki/Snaps-Page). For example,...
 
 - If you removed the Firefox Snap, remove the corresponding Debian package using:
     ```bash
