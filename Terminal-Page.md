@@ -2,27 +2,63 @@ The Cubic Terminal Page is a virtual environment where you can customize your Li
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Terminal%20Page.png" width="600"/>
 
-### Live Environment
+### Changes Apply Immediately
 
-While customizing newer versions of Ubuntu (Ubuntu Server Groovy Gorilla 21.10 and newer, Ubuntu Desktop 23.04 Lunar Lobster and newer), some of your customizations may not be visible in the Live Environment because the "overlay" file system (that contains the Subiquity Installer snap package) may obscure your changes. However, when you install your modified OS, the "overlay" file system is not copied onto your computer, and the customizations you made on the Terminal page will be installed.
+Any changes you make to the file system are applied immediately. When you are done making your changes, click the Next button. Remember, you can always come back to the terminal environment for this project to make additional customizations in the future.
 
-### Services
+If you accidentally exit the virtual environment, it will automatically restart.
 
-There are no active services in this virtual environment, as you would find in an actual running OS. This is because the terminal in Cubic is not a "running" OS. It is just a secure, isolated file system that you have root access to, in order to edit, add, or delete files. Thus, services such as `snapd`, `systemd`, `X11`, etc. can not run in the virtual environment in Cubic.
+### No Services
 
-### Snaps
+There are no active services in this virtual environment, as you would find in an actual running OS. This is because the terminal in Cubic is not a "running" OS. It is a secure, sand-boxed file system that you have root access to, in order to edit, add, or delete files. Thus, services such as `snapd`, `systemd`, `X11`, etc. can not run in the virtual environment in Cubic.
 
-Snaps cannot be installed using Cubic. However, you can remove snaps using the [Snaps page](https://github.com/PJ-Singh-001/Cubic/wiki/Snaps-Page).
+### Editing Files
 
-For older versions of Ubuntu, prior to Ubuntu Server Groovy Gorilla 21.10 and Ubuntu Desktop 23.04 Lunar Lobster, you can simply remove the `snapd` package to remove all snaps.
+You may use the nano text editor to edit files. For example, to edit the sources repositories list, type
 
-```bash
-apt --yes --quiet --quiet --quiet autoremove --purge snapd
-```
+    nano /etc/apt/sources.list
 
-For newer versions of Ubuntu, do not remove `snapd` because Ubuntu's installer is a snap app that requires this package.
+To exit nano, type <kbd>Ctrl</kbd>+<kbd>X</kbd> and you will be prompted to save the file. Type <kbd>Y</kbd> to save the file, and press <kbd>Enter</kbd> to accept the default file name. Otherwise, type <kbd>N</kbd> to cancel saving the file.
 
-If you removed any snap packages on the previous [Snaps page](https://github.com/PJ-Singh-001/Cubic/wiki/Snaps-Page), manually remove any related deb packages. For example,...
+<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Terminal%20Page%20Nano.png" width="600"/>
+
+### Copying or Pasting Text
+
+The right-click context menu allows you to select all text, copy text, and paste text in the terminal. Additionally, the keyboard shortcut <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd> can be used to select all text, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> can be used to copy text, and <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> can be used to paste text.
+
+### Copying Files
+
+You may copy files or directories into the _current directory_ by dragging them onto the terminal window, by using the copy button in the header bar, or by using the right-click context menu. Always remember to `cd` to the directory where you want to copy files into.
+
+The [Terminal Copy Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Copy-Page) will be shown, listing the files to copy. This page only supports copying local files. To copy files over the network, use the `rcp` or `scp` commands within the terminal environment.
+
+### Network
+
+For older version of Ubuntu, DNS lookups may not work in this environment, so `apt` will present a "Name or service not known" error. This is because the link `/etc/resolv.conf` points to `/run/systemd/resolve/stub-resolv.conf`. But `stub-resolv.conf` does not exist.
+
+To resolve this, execute the following commands...
+
+    mkdir /run/systemd/resolve/
+    echo "nameserver 127.0.1.1
+    search network" | tee /run/systemd/resolve/resolv.conf
+    ln -sr /run/systemd/resolve/resolv.conf /run/systemd/resolve/stub-resolv.conf
+
+### Testing in the Live Environment
+
+Your customizations may be tested from the [Project Test page](https://github.com/PJ-Singh-001/Cubic/wiki/Project-Test-Page) (for previously generated projects) or from the [Finish Test page](https://github.com/PJ-Singh-001/Cubic/wiki/Finish-Test-Page).
+
+While customizing newer versions of Ubuntu (Ubuntu Server Impish Indri 21.10 and newer, Ubuntu Desktop 23.04 Lunar Lobster and newer), some of your customizations may not be visible in the Live Environment because the "overlay" file system (that contains the Subiquity Installer snap package) may obscure your changes. However, when you install your modified OS, the "overlay" file system is not copied onto your computer, and the customizations you made on the Terminal page will be installed.
+
+### Removing Snaps (Newer Versions of Ubuntu)
+
+Snaps cannot be installed using Cubic. However, you can use this technique to remove Snaps for the following versions of Ubuntu:
+
+- Ubuntu Server 22.04 LTS (Jammy Jellyfish) and newer
+- Ubuntu Dedktop 23.10 (Mantic Minotaur) and newer
+
+For these versions of Ubuntu, do not remove `snapd` because Ubuntu's installer is a snap app that requires this package.
+
+Manually remove any related deb packages for any snap packages you removed on the previous [Snaps page](https://github.com/PJ-Singh-001/Cubic/wiki/Snaps-Page). For example,...
 
 - If you removed the Firefox Snap, remove the corresponding Debian package using:
     ```bash
@@ -44,38 +80,20 @@ If the Snap Seed service takes too long, during boot up, set a time-out (such as
     mkdir --parents /etc/systemd/system/snapd.seeded.service.d
     echo -e "[Service]\nTimeoutStartSec=60s" | tee /etc/systemd/system/snapd.seeded.service.d/override.conf
 
-### Changes on the Terminal Page
+### Removing Snaps (Older Versions of Ubuntu)
 
-Any changes you make to the file system are applied immediately. When you are done making your changes, click the Next button. Remember, you can always come back to the terminal environment for this project to make additional customizations in the future.
+Snaps cannot be installed using Cubic. However, you can use this technique to remove Snaps for the following versions of Ubuntu:
 
-If you accidentally exit the virtual environment, it will automatically restart.
+- Ubuntu Server 21.10 (Impish Indri) and older
+- Ubuntu Desktop 23.04 (Lunar Lobster) and older
 
-### Network
+For these versions of Ubuntu you can simply remove the `snapd` package to remove all snaps.
 
-DNS lookups may not work in this environment, and you may not be able to use apt due to a "Name or service not known" error. This is because the link `/etc/resolv.conf` points to `/run/systemd/resolve/stub-resolv.conf`. But `stub-resolv.conf` does not exist.
+```bash
+apt --yes --quiet --quiet --quiet autoremove --purge snapd
+```
 
-To resolve this, execute the following command...
-
-    mkdir /run/systemd/resolve/
-    echo "nameserver 127.0.1.1
-    search network" | tee /run/systemd/resolve/resolv.conf
-    ln -sr /run/systemd/resolve/resolv.conf /run/systemd/resolve/stub-resolv.conf
-
-### Customization Examples
-
-Here are a few examples of customizing Ubuntu using the command line...
-
-You may use the nano text editor to edit files. For example, to edit the sources repositories list, type
-
-    nano /etc/apt/sources.list
-
-To exit nano, type <kbd>Ctrl</kbd>+<kbd>X</kbd> and you will be prompted to save the file. Type <kbd>Y</kbd> to save the file, and press <kbd>Enter</kbd> to accept the default file name. Otherwise, type <kbd>N</kbd> to cancel saving the file.
-
-<img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Terminal%20Page%20Nano.png" width="600"/>
-
-You can copy files or directories into the _current directory_ by dragging them onto the terminal window, by using the copy button in the header bar, or by using the right-click context menu. Although Cubic currently does not support copying files over the network, you can use the `rcp` or `scp` commands within the terminal environment to copy network files.
-
-The right-click context menu also allows you to select all text, copy text, and paste text in the terminal. Additionally, the keyboard shortcut <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd> can be used to select all text, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> can be used to copy text, and <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd> can be used to paste text.
+### Wall Paper Example
 
 Here is an example to copy additional wallpapers into your customized environment.
 
@@ -84,3 +102,56 @@ Here is an example to copy additional wallpapers into your customized environmen
 Then simply drag the new wallpapers onto the Cubic window.
 
 Tip: Be sure to list the new wallpapers in an XML file under `/usr/share/gnome-background-properties`, so they will be listed in the Change Background dialog when the user right-clicks on his/her desktop.
+
+### Firefox Debian Package Example
+
+You can replace the Firefox Snap with a Debian version.
+
+1. Select the Firefox snap on the previous [Snaps page](https://github.com/PJ-Singh-001/Cubic/wiki/Snaps-Page) to remove it.
+
+2. On this page, remove the existing Debian package that forces installation of the Snap version of Firefox.
+
+        apt --yes --quiet --quiet --quiet autoremove --purge '?name(firefox)'
+
+3. Import the Mozilla APT repository signing key.
+
+        install -d -m 0755 /etc/apt/keyrings
+        wget --tries=3 --timeout=120 --continue --no-clobber https://packages.mozilla.org/apt/repo-signing-key.gpg -O /etc/apt/keyrings/packages.mozilla.org.asc
+
+4. Add Mozilla to your sources list.
+
+        nano /etc/apt/sources.list.d/mozilla.sources
+
+    Add the following and type <kbd>CTRL</kbd>-<kbd>X</kbd>, <kbd>Shift</kbd>-<kbd>Y</kbd>, <kbd>Enter</kbd> to save.
+
+        Types: deb
+        URIs: https://packages.mozilla.org/apt
+        Suites: mozilla
+        Components: main
+        Signed-By: /etc/apt/keyrings/packages.mozilla.org.asc
+
+4. Prioritize the Debian package version of Firefox.
+
+        nano /etc/apt/preferences.d/mozilla
+
+    Add the following and type <kbd>CTRL</kbd>-<kbd>X</kbd>, <kbd>Shift</kbd>-<kbd>Y</kbd>, <kbd>Enter</kbd> to save.
+
+        Package: *
+        Pin: origin packages.mozilla.org
+        Pin-Priority: 1000
+
+        Package: firefox*
+        Pin: release o=Ubuntu
+        Pin-Priority: -1
+
+5. Prevent unattended upgrades from replacing the Deb package with the Snap.
+
+        nano /etc/apt/apt.conf.d/51unattended-upgrades-firefox
+
+    Add the following and type <kbd>CTRL</kbd>-<kbd>X</kbd>, <kbd>Shift</kbd>-<kbd>Y</kbd>, <kbd>Enter</kbd> to save.
+
+        Unattended-Upgrade::Allowed-Origins:: "namespaces/moz-fx-productdelivery-pr-38b5/repositories/mozilla:mozilla";
+
+6. Finally, install the Firefox Debian package.
+
+        apt install firefox
