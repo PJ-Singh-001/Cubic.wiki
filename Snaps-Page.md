@@ -1,6 +1,6 @@
 **THIS FEATURE HAS NOT BEEN RELEASED YET**
 
-The Snaps Page allows you to **remove** existing Snap packages.
+The Snaps Page allows you to **remove** existing Snap packages. You cannot install new Snaps using Cubic.
 
 1. On the Snaps Page, select the Snap package(s) you want to remove.
 2. Click the <kbd>Customize❭</kbd> button to proceed.
@@ -10,10 +10,14 @@ The Snaps Page allows you to **remove** existing Snap packages.
 
 ### Important warnings:
 - This action cannot be undone.
-- Removed Snap packages cannot be reinstalled. (Remember: you cannot install new Snaps using Cubic.)
-- Do not uninstall all Snap packages. The Ubuntu installer (Ubuntu Desktop Bootstrap) depends on other Snap packages, so removing everything will break the installation.
+- Removed Snap packages cannot be reinstalled.
+- You will require additional disk space to remove Snaps.
+- Do not uninstall all Snap packages.
 
 ### Recommended Snap packages to remove:
+
+The Ubuntu installer (Ubuntu Desktop Bootstrap) depends on other Snap packages, so removing everything will break the installation.
+
 These are commonly safe targets to remove:
 - Firefox
 - Snap Store
