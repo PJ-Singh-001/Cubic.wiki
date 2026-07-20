@@ -12,7 +12,7 @@ There are no active services in this virtual environment, as you would find in a
 
 ### Snaps
 
-Smaps can not be installed using Cubic. However, you can remove snaps using the [Snaps page](https://github.com/PJ-Singh-001/Cubic/wiki/Snaps-Page).
+Snaps cannot be installed using Cubic. However, you can remove snaps using the [Snaps page](https://github.com/PJ-Singh-001/Cubic/wiki/Snaps-Page).
 
 For older versions of Ubuntu, prior to Ubuntu Server Groovy Gorilla 21.10 and Ubuntu Desktop 23.04 Lunar Lobster, you can simply remove the `snapd` package to remove all snaps.
 
