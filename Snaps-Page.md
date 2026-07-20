@@ -42,3 +42,6 @@ While Cubic is removing Snap packages:
 - Do not exit Cubic.
 
 Interrupting the process may leave your customized filesystem in an inconsistent state.
+
+### Note about Installation:
+
