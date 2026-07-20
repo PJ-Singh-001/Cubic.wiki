@@ -6,6 +6,19 @@ While customizing newer versions of Ubuntu (Ubuntu Server Groovy Gorilla 21.10 a
 
 Note that there are no active services in this virtual environment, as you would find in an actual running OS. This is because the terminal in Cubic is not a "running" OS. It is just a secure, isolated file system that you have root access to, in order to edit, add, or delete files. Thus, services such as `systemd`, `X11`, `snapd`, etc. can not run in the virtual environment in Cubic.
 
+Do not remove `snapd` because Ubuntu's installer, starting with Ubuntu 23.04, is a snap app that requires this package.
+
+If removed any snap packages on the previous [Snaps page](https://github.com/PJ-Singh-001/Cubic/wiki/Snaps-Page), manually remove any related deb packages. For example,...
+
+- If you removed the Firefox Snap, remove the corresponding Debian package using:
+    ```bash
+    apt --yes --quiet --quiet --quiet autoremove --purge '?name(firefox)'
+    ```
+
+- If you removed the Thunderbird Snap, remove the corresponding Debian package using:
+    ```bash
+    apt --yes --quiet --quiet --quiet autoremove --purge '?name(thunderbird)'
+
 Any changes you make to the file system are applied immediately. When you are done making your changes, click the Next button. Remember, you can always come back to the terminal environment for this project to make additional customizations in the future.
 
 If you accidentally exit the virtual environment, it will automatically restart.
