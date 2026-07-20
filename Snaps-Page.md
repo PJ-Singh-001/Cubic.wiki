@@ -6,13 +6,13 @@ The Snaps Page allows you to **remove** existing Snap packages. You cannot insta
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Snaps%20Page.png" width="600"/>
 
-### Important warnings:
+### Important Warnings
 - This action cannot be undone.
 - Removed Snap packages cannot be reinstalled.
 - You will require additional disk space to remove Snaps.
 - Do not uninstall all Snap packages.
 
-### Recommended Snap packages to remove:
+### Recommended Snap Packages to Remove
 
 The Ubuntu installer (Ubuntu Desktop Bootstrap) depends on other Snap packages, so removing everything will break the installation.
 
@@ -21,7 +21,7 @@ These are commonly safe targets to remove:
 - Snap Store
 - Thunderbird
 
-### After removal:
+### After Removal
 Once the selected Snaps are removed, Cubic will automatically transition to the [Terminal Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page), where you must manually remove any `deb` packages related to the removed Snap apps.
 
 For example,
@@ -38,7 +38,7 @@ For example,
 
 See the [Terminal page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page) for additional steps you can take.
 
-### Don’t interrupt the process:
+### Don’t Interrupt the Process
 While Cubic is removing Snap packages:
 - Do not cancel by clicking the <kbd>❬Back</kbd> button. (Note <kbd>❬Back</kbd> button has been disabled to prevent this).
 - Do not exit Cubic.
