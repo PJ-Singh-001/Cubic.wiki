@@ -1,5 +1,3 @@
-**THIS FEATURE HAS NOT BEEN RELEASED YET**
-
 The Snaps Page allows you to **remove** existing Snap packages. You cannot install new Snaps using Cubic.
 
 1. On the Snaps Page, select the Snap package(s) you want to remove.
