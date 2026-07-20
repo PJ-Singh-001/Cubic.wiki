@@ -5,19 +5,19 @@ The Snaps Page allows you to **remove** existing Snap packages. You cannot insta
 3. Cubic will delete all files associated with the selected Snap package(s)
 3. Cubic will update the Snap configurations accordingly
 
-If you do not want to remove any Snaps, just click the <kbd>Customize❭</kbd> button without making any selections.
+To skip removing Snaps, just click the <kbd>Customize❭</kbd> button without making any selections.
 
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Snaps%20Page.png" width="600"/>
 
 ### Important Warnings
-- This action cannot be undone.
-- Removed Snap packages cannot be reinstalled.
-- You will require additional disk space to remove Snaps.
-- Do not uninstall all Snap packages.
+- This action cannot be undone
+- Removed Snap packages cannot be reinstalled
+- You will require additional disk space to remove Snaps
+- Do not uninstall all Snap packages
 
 ### Recommended Snap Packages to Remove
 
-The Ubuntu installer (Ubuntu Desktop Bootstrap) depends on other Snap packages, so removing everything will break the installation.
+The Ubuntu installer Snap (Ubuntu Desktop Bootstrap) depends on other Snap packages, so removing everything will break the installation.
 
 These are commonly safe targets to remove:
 - Firefox
@@ -27,7 +27,7 @@ These are commonly safe targets to remove:
 ### After Removal
 Once the selected Snaps are removed, Cubic will automatically transition to the [Terminal Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page), where you must manually remove any `deb` packages related to the removed Snap apps.
 
-For example,
+For example..
 
 - If you removed the Firefox Snap, remove the corresponding Debian package using:
     ```bash
