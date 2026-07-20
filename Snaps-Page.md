@@ -22,10 +22,19 @@ These are commonly safe targets to remove:
 ### After removal:
 Once the selected Snaps are removed, Cubic will automatically transition to the [Terminal Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page).
 
-On the [Terminal Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page), you must manually remove any `deb` packages related to the removed Snap apps. For example, if you removed the Firefox Snap, remove the corresponding Debian package using:
-```bash
-apt remove --purge firefox
-```
+On the [Terminal Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page), you must manually remove any `deb` packages related to the removed Snap apps.
+
+For example,
+
+- If you removed the Firefox Snap, remove the corresponding Debian package using:
+    ```bash
+    apt --yes --quiet --quiet --quiet autoremove --purge '?name(firefox)'
+    ```
+
+- If you removed the Thunderbird Snap, remove the corresponding Debian package using:
+    ```bash
+    apt --yes --quiet --quiet --quiet autoremove --purge '?name(thunderbird)'
+    ```
 
 ### Don’t interrupt the process:
 While Cubic is removing Snap packages:
