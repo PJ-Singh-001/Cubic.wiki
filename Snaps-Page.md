@@ -20,9 +20,7 @@ These are commonly safe targets to remove:
 - Thunderbird
 
 ### After removal:
-Once the selected Snaps are removed, Cubic will automatically transition to the [Terminal Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page).
-
-On the [Terminal Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page), you must manually remove any `deb` packages related to the removed Snap apps.
+Once the selected Snaps are removed, Cubic will automatically transition to the [Terminal Page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page), where you must manually remove any `deb` packages related to the removed Snap apps.
 
 For example,
 
@@ -35,6 +33,8 @@ For example,
     ```bash
     apt --yes --quiet --quiet --quiet autoremove --purge '?name(thunderbird)'
     ```
+
+See the [Terminal page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page) for additional steps you can take.
 
 ### Don’t interrupt the process:
 While Cubic is removing Snap packages:
