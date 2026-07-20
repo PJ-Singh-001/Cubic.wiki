@@ -8,7 +8,7 @@ While customizing newer versions of Ubuntu (Ubuntu Server Groovy Gorilla 21.10 a
 
 ### Services
 
-Note that there are no active services in this virtual environment, as you would find in an actual running OS. This is because the terminal in Cubic is not a "running" OS. It is just a secure, isolated file system that you have root access to, in order to edit, add, or delete files. Thus, services such as `snapd`, `systemd`, `X11`, etc. can not run in the virtual environment in Cubic.
+There are no active services in this virtual environment, as you would find in an actual running OS. This is because the terminal in Cubic is not a "running" OS. It is just a secure, isolated file system that you have root access to, in order to edit, add, or delete files. Thus, services such as `snapd`, `systemd`, `X11`, etc. can not run in the virtual environment in Cubic.
 
 ### Snaps
 
@@ -39,12 +39,10 @@ The Ubuntu installer snap package `ubuntu-desktop-bootstrap` requires an Interne
     apt --yes install --reinstall linux-generic
     apt --yes install --reinstall linux-headers-generic
 
-If the Snap Seed service takes too long, during boot up, set a time-out as follows:
+If the Snap Seed service takes too long, during boot up, set a time-out (such as 60 seconds) as follows.
 
     mkdir --parents /etc/systemd/system/snapd.seeded.service.d
     echo -e "[Service]\nTimeoutStartSec=60s" | tee /etc/systemd/system/snapd.seeded.service.d/override.conf
-
-
 
 ### Changes on the Terminal Page
 
