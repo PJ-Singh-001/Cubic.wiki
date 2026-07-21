@@ -1,7 +1,7 @@
 **General Information**
 
 * [About Cubic](https://github.com/PJ-Singh-001/Cubic/wiki/About-Cubic)
-* [Donate to Cubic](https://github.com/PJ-Singh-001/Cubic/wiki/Donate-to-Cubic)
+* [Support Cubic](https://github.com/PJ-Singh-001/Cubic/wiki/Support-Cubic)
 * [Install Cubic](https://github.com/PJ-Singh-001/Cubic/wiki/Install-Cubic)
 * [Run Cubic](https://github.com/PJ-Singh-001/Cubic/wiki/Run-Cubic)
 
