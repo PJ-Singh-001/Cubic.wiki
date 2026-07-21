@@ -7,6 +7,8 @@ The Snaps Page allows you to **remove** existing Snap packages. You cannot insta
 
 To skip removing Snaps, just click the <kbd>Customize❭</kbd> button without making any selections.
 
+This page will automatically transition to the next page when it is done.
+
 <img src="https://github.com/PJ-Singh-001/Cubic/blob/release/screenshots/Cubic%20Snaps%20Page.png" width="600"/>
 
 ### Important Warnings
