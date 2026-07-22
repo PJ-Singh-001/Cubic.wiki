@@ -45,7 +45,7 @@ To resolve this, execute the following commands...
 
 ### Testing in the Live Environment
 
-Your customizations may be tested from the [Project Test page](https://github.com/PJ-Singh-001/Cubic/wiki/Project-Test-Page) (for previously generated projects) or from the [Finish Test page](https://github.com/PJ-Singh-001/Cubic/wiki/Finish-Test-Page).
+Your customizations may be tested from the [Project Test page](https://github.com/PJ-Singh-001/Cubic/wiki/Project-Test-Page) (for previously generated projects) or from the [Finish Test page](https://github.com/PJ-Singh-001/Cubic/wiki/Finish-Test-Page) after you have generated your custom ISO.
 
 While customizing newer versions of Ubuntu (Ubuntu Server Impish Indri 21.10 and newer, Ubuntu Desktop 23.04 Lunar Lobster and newer), some of your customizations may not be visible in the Live Environment because the "overlay" file system (that contains the Subiquity Installer snap package) may obscure your changes. However, when you install your modified OS, the "overlay" file system is not copied onto your computer, and the customizations you made on the Terminal page will be installed.
 
@@ -93,7 +93,7 @@ For these versions of Ubuntu you can simply remove the `snapd` package to remove
 apt --yes --quiet --quiet --quiet autoremove --purge snapd
 ```
 
-### Wall Paper Example
+### Example: Wall Paper
 
 Here is an example to copy additional wallpapers into your customized environment.
 
@@ -103,7 +103,7 @@ Then simply drag the new wallpapers onto the Cubic window.
 
 Tip: Be sure to list the new wallpapers in an XML file under `/usr/share/gnome-background-properties`, so they will be listed in the Change Background dialog when the user right-clicks on his/her desktop.
 
-### Firefox Debian Package Example
+### Example: Firefox Debian Package
 
 You can replace the Firefox Snap with a Debian version.
 
@@ -155,3 +155,30 @@ You can replace the Firefox Snap with a Debian version.
 6. Finally, install the Firefox Debian package.
 
         apt install firefox
+
+### Example: Customizing Gsettings
+
+You can specify custom gsettings. Here is an example to customize which icons appear in the Dock. In this example the Dock will show the Ubuntu Installer, Firefox, Files, Text Editor, Terminal, Calculator, and System Monitor.
+
+Note that `ubuntu-desktop-bootstrap_ubuntu-desktop-bootstrap.desktop` is the Desktop Installer. This will only appear in the Live Environment, not in your installed system (because applications that are not installed are not shown in the Dock, even if they are listed in the `favorite-apps` gsettings key).
+Also, note that `firefox.desktop` is the name of the Debian version of Firefox.
+
+ 1. Create a file named `90_custom-settings.gschema.override` on your local machine.
+
+ 2. Add the following content and save the file:
+
+        [org.gnome.shell:ubuntu]
+        favorite-apps = ['ubuntu-desktop-bootstrap_ubuntu-desktop-bootstrap.desktop', 'firefox.desktop', 'org.gnome.Nautilus.desktop', 'org.gnome.TextEditor.desktop', 'org.gnome.Ptyxis.desktop', 'org.gnome.Calculator.desktop', 'org.gnome.SystemMonitor.desktop']
+
+ 3. On Cubic's Terminal page, change directory to `/usr/share/glib-2.0/schemas/`.
+
+        cd /usr/share/glib-2.0/schemas/
+
+ 4. Drag the new file `90_custom-settings.gschema.override` onto Cubic's Terminal.
+
+ 5. When the [Terminal Copy page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Copy-Page) appears, click the <kbd>Copy</kbd> button to copy the file into the current directory.
+
+ 6. Execute the following to update the gsettings:
+
+        glib-compile-schemas /usr/share/glib-2.0/schemas/
+
