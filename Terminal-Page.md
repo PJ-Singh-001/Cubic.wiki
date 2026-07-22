@@ -165,6 +165,8 @@ Also, note that `firefox.desktop` is the name of the Debian version of Firefox.
 
  1. Create a file named `90_custom-settings.gschema.override` on your local machine.
 
+    (Gschema override configuration files that start with higher numbers take precedence over files that start with lower numbers).
+
  2. Add the following content and save the file:
 
         [org.gnome.shell:ubuntu]
