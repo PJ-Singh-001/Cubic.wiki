@@ -160,9 +160,6 @@ You can replace the Firefox Snap with a Debian version.
 
 You can specify custom gsettings. Here is an example to customize which icons appear in the Dock. In this example the Dock will show the Ubuntu Installer, Firefox, Files, Text Editor, Terminal, Calculator, and System Monitor.
 
-Note that `ubuntu-desktop-bootstrap_ubuntu-desktop-bootstrap.desktop` is the Desktop Installer. This will only appear in the Live Environment, not in your installed system (because applications that are not installed do not appear in the Dock, even if they are listed in the `favorite-apps` gsettings key).
-Also, note that `firefox.desktop` is the name of the Debian version of Firefox.
-
  1. Create a file named `90_custom-settings.gschema.override` on your local machine.
 
     (Gschema override configuration files that start with higher numbers take precedence over files that start with lower numbers).
@@ -171,6 +168,13 @@ Also, note that `firefox.desktop` is the name of the Debian version of Firefox.
 
         [org.gnome.shell:ubuntu]
         favorite-apps = ['ubuntu-desktop-bootstrap_ubuntu-desktop-bootstrap.desktop', 'firefox.desktop', 'org.gnome.Nautilus.desktop', 'org.gnome.TextEditor.desktop', 'org.gnome.Ptyxis.desktop', 'org.gnome.Calculator.desktop', 'org.gnome.SystemMonitor.desktop']
+
+    The `favorite-apps` key belongs to the `org.gnome.shell` gsettings schema. This key is used to specify which applications are shown in the Dock.
+
+    Note that `ubuntu-desktop-bootstrap_ubuntu-desktop-bootstrap.desktop` is the Snap based Desktop Installer. This will only appear in the Live Environment, not in your installed system (because applications that are not installed do not appear in the Dock, even if they are listed in the `favorite-apps` gsettings key).
+
+    Also, note that `firefox.desktop` is the name of the Debian version of Firefox.
+
 
  3. On Cubic's Terminal page, change directory to `/usr/share/glib-2.0/schemas/`.
 
