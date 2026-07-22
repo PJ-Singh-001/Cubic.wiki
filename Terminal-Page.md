@@ -154,6 +154,7 @@ You can replace the Firefox Snap with a Debian version.
 
 6. Finally, install the Firefox Debian package.
 
+        apt update
         apt install firefox
 
 ### Example: Customizing Gsettings
