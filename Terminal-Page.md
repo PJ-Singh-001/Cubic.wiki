@@ -82,7 +82,7 @@ If the Snap Seed service takes too long, during boot up, set a time-out (such as
 
 ### Removing Snaps (Older Versions of Ubuntu)
 
-Snaps cannot be installed using Cubic. However, you can use this technique to remove Snaps for the following versions of Ubuntu:
+Snaps cannot be installed using Cubic. However, you can use this technique to remove _all_ Snaps for the following versions of Ubuntu:
 
 - Ubuntu Server 21.10 (Impish Indri) and older
 - Ubuntu Desktop 23.04 (Lunar Lobster) and older
@@ -160,7 +160,7 @@ You can replace the Firefox Snap with a Debian version.
 
 You can specify custom gsettings. Here is an example to customize which icons appear in the Dock. In this example the Dock will show the Ubuntu Installer, Firefox, Files, Text Editor, Terminal, Calculator, and System Monitor.
 
-Note that `ubuntu-desktop-bootstrap_ubuntu-desktop-bootstrap.desktop` is the Desktop Installer. This will only appear in the Live Environment, not in your installed system (because applications that are not installed are not shown in the Dock, even if they are listed in the `favorite-apps` gsettings key).
+Note that `ubuntu-desktop-bootstrap_ubuntu-desktop-bootstrap.desktop` is the Desktop Installer. This will only appear in the Live Environment, not in your installed system (because applications that are not installed do not appear in the Dock, even if they are listed in the `favorite-apps` gsettings key).
 Also, note that `firefox.desktop` is the name of the Debian version of Firefox.
 
  1. Create a file named `90_custom-settings.gschema.override` on your local machine.
