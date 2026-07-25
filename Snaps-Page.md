@@ -1,9 +1,9 @@
 The Snaps Page allows you to **remove** existing Snap packages. You cannot install new Snaps using Cubic.
 
-1. On the Snaps Page, select the Snap package(s) you want to remove
-2. Click the <kbd>Customize❭</kbd> button to proceed
-3. Cubic will delete all files associated with the selected Snap package(s)
-3. Cubic will update the Snap configurations accordingly
+1. On the Snaps Page, select the Snap package(s) you want to remove.
+2. Click the <kbd>Customize❭</kbd> button to proceed.
+3. Cubic will remove all files associated with the selected Snap package(s).
+3. Cubic will update the Snap configurations accordingly.
 
 This page will automatically transition to the next page when it is done.
 
