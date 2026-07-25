@@ -45,7 +45,7 @@ See the [Terminal page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page
 
 ### Don’t Interrupt the Process
 While Cubic is removing Snap packages:
-- Do not cancel by clicking the <kbd>❬Back</kbd> button. (Note <kbd>❬Back</kbd> button has been disabled to prevent this).
+- Do not cancel by clicking the <kbd>❬Back</kbd> button. (Note the <kbd>❬Back</kbd> button has been disabled to prevent this).
 - Do not exit Cubic.
 
 Interrupting the process may leave your customized filesystem in an inconsistent state.
