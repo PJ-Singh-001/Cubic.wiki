@@ -130,6 +130,14 @@ You can replace the Firefox Snap with a Debian version.
         Components: main
         Signed-By: /etc/apt/keyrings/packages.mozilla.org.asc
 
+    Also, create a sources list file for mozilla.
+
+        nano /etc/apt/sources.list.d/mozilla.list
+
+    Add the following and type <kbd>CTRL</kbd>-<kbd>X</kbd>, <kbd>Shift</kbd>-<kbd>Y</kbd>, <kbd>Enter</kbd> to save.
+
+        deb [signed-by=/etc/apt/keyrings/packages.mozilla.org.asc] https://packages.mozilla.org/apt mozilla main
+
 4. Prioritize the Debian package version of Firefox.
 
         nano /etc/apt/preferences.d/mozilla
