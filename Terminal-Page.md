@@ -103,22 +103,56 @@ Then simply drag the new wallpapers onto the Cubic window.
 
 Tip: Be sure to list the new wallpapers in an XML file under `/usr/share/gnome-background-properties`, so they will be listed in the Change Background dialog when the user right-clicks on his/her desktop.
 
+
 ### Example: Firefox Debian Package
 
 You can replace the Firefox Snap with a Debian version.
 
-1. Select the Firefox snap on the previous [Snaps page](https://github.com/PJ-Singh-001/Cubic/wiki/Snaps-Page) to remove it.
+ 1. Select the Firefox snap on the previous [Snaps page](https://github.com/PJ-Singh-001/Cubic/wiki/Snaps-Page) to remove it.
 
-2. On this page, remove the existing Debian package that forces installation of the Snap version of Firefox.
+ 2. On this page, remove the existing Debian package that forces installation of the Snap version of Firefox.
 
         apt --yes --quiet --quiet --quiet autoremove --purge '?name(firefox)'
 
-3. Import the Mozilla APT repository signing key.
+ 3. Prioritize the Debian package version of Firefox.
+
+        nano /etc/apt/preferences.d/firefox
+
+    Add the following and type <kbd>CTRL</kbd>-<kbd>X</kbd>, <kbd>Shift</kbd>-<kbd>Y</kbd>, <kbd>Enter</kbd> to save.
+
+        Package: firefox*
+        Pin: release o=Ubuntu*
+        Pin-Priority: -1
+
+ 5. Add the Mozilla repository
+
+        apt update
+        apt install software-properties-common
+
+        add-apt-repository ppa:mozillateam/ppa
+
+ 6. Finally, install the Firefox Debian package.
+
+        apt update
+        apt install firefox
+
+
+### Example: Firefox Debian Package (NOT WORKING)
+
+You can replace the Firefox Snap with a Debian version.
+
+ 1. Select the Firefox snap on the previous [Snaps page](https://github.com/PJ-Singh-001/Cubic/wiki/Snaps-Page) to remove it.
+
+ 2. On this page, remove the existing Debian package that forces installation of the Snap version of Firefox.
+
+        apt --yes --quiet --quiet --quiet autoremove --purge '?name(firefox)'
+
+ 3. Import the Mozilla APT repository signing key.
 
         install -d -m 0755 /etc/apt/keyrings
         wget --tries=3 --timeout=120 --continue --no-clobber https://packages.mozilla.org/apt/repo-signing-key.gpg -O /etc/apt/keyrings/packages.mozilla.org.asc
 
-4. Add Mozilla to your sources list.
+ 4. Add Mozilla to your sources list.
 
         nano /etc/apt/sources.list.d/mozilla.sources
 
@@ -138,7 +172,7 @@ You can replace the Firefox Snap with a Debian version.
 
         deb [signed-by=/etc/apt/keyrings/packages.mozilla.org.asc] https://packages.mozilla.org/apt mozilla main
 
-4. Prioritize the Debian package version of Firefox.
+ 5. Prioritize the Debian package version of Firefox.
 
         nano /etc/apt/preferences.d/mozilla
 
@@ -152,7 +186,7 @@ You can replace the Firefox Snap with a Debian version.
         Pin: release o=Ubuntu
         Pin-Priority: -1
 
-5. Prevent unattended upgrades from replacing the Deb package with the Snap.
+ 6. Prevent unattended upgrades from replacing the Deb package with the Snap.
 
         nano /etc/apt/apt.conf.d/51unattended-upgrades-firefox
 
@@ -160,7 +194,7 @@ You can replace the Firefox Snap with a Debian version.
 
         Unattended-Upgrade::Allowed-Origins:: "namespaces/moz-fx-productdelivery-pr-38b5/repositories/mozilla:mozilla";
 
-6. Finally, install the Firefox Debian package.
+ 7. Finally, install the Firefox Debian package.
 
         apt update
         apt install firefox
