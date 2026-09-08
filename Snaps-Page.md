@@ -41,7 +41,7 @@ For example..
     apt --yes --quiet --quiet --quiet autoremove --purge '?name(thunderbird)'
     ```
 
-See the [Terminal page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page) for additional steps you can take.
+See the [Terminal page](https://github.com/PJ-Singh-001/Cubic/wiki/Terminal-Page#removing-snaps-newer-versions-of-ubuntu) for additional steps you can take.
 
 ### Don’t Interrupt the Process
 While Cubic is removing Snap packages:
